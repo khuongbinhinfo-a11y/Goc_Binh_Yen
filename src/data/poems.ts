@@ -3468,6 +3468,32 @@ Lê Dũng`,
       licenseNote: "Ảnh do chủ dự án tự upload R2 với key images/poems/nhu-la-em.png.",
     },
   },
+  {
+    slug: "vi-sao-thuong",
+    title: "VÌ SAO THƯƠNG",
+    tag: "Thơ tình",
+    summary: "Một lời tự tình về mối thương sâu đậm, không thể lý giải bằng lời, bắt nguồn từ những kỷ niệm thuở ban đầu, vẻ đẹp tâm hồn và lời hẹn thủy chung vượt qua cả kiếp người.",
+    author: "Lê Dũng",
+    locationDate: "Cái Lậy, 11/11/2024",
+    cardImage: "/images/poems/vi-sao-thuong.png",
+    heroImage: "/images/poems/vi-sao-thuong.png",
+    audioUrl: "/audio/doc-tho/vi-sao-thuong.m4a",
+    hasAudio: true,
+    content: "Người hỏi ta vì sao thương ?\nNgười ơi mưa nắng chuyện bình thường .\n“Phải lòng “ cả đời không quên được .\nKhó lòng nói được vì sao thương.?\nTriệu người ngang qua không nhớ ai .\nMột người dưng , cứ nhớ thương hoài .\nNếu có thương ta , người hãy đợi .\nCầu Nại Hà nhớ đợi nhau nha !\nThương lắm lần đầu tiên thuở ấy.\nTay nắm tay , đôi mắt thẩn thờ.\nTa cùng nghe tìm mình rừng rẫy .\nTóc ngắn , dài trộn lẫn vào nhau .\nCó chết đi ta không quên được .\nDáng kiểu thơm ... suối tóc mây bay .\nCái nết hiền lành , lòng nhân hậu.\nNụ cười duyên tỏa nắng ban mai .\nNgười hỏi vì sao thương ? Thương chị ? \nNgười xinh , tính nết lại như mì .\nĐoan trang yễu địu nàng thục nữ .\nQuan tử khiến ai chẳng hảo cầu .\nCái Lậy \n11/11/2024\nLê Dũng",
+    status: "published",
+    analysis: {
+      emotionFlow: "Từ câu hỏi vì sao thương, tác giả dẫn người đọc qua nỗi nhớ, lời hẹn nơi cầu Nại Hà, những khoảnh khắc tay trong tay, rồi trở về với vẻ đẹp hiền lành, nhân hậu của người mình thương.",
+      standoutImages: "Triệu người đi ngang qua, cầu Nại Hà, đôi bàn tay đan vào nhau, mái tóc bay trong gió và nụ cười tỏa nắng ban mai.",
+      meaning: "Tình thương sâu đậm không dễ gọi tên bằng một lý do duy nhất; nó được nuôi dưỡng bởi ký ức, sự gắn bó, nét duyên và lòng nhân hậu của người mình yêu.",
+      memorableLine: "Triệu người ngang qua không nhớ ai .\nMột người dưng , cứ nhớ thương hoài .",
+    },
+    imageResearch: {
+      moodKeywords: ["thủy chung", "tay trong tay", "suối tóc", "nắng ban mai", "hoài niệm", "miền quê Nam Bộ"],
+      referenceLinks: [],
+      recommendedScene: "Đôi tình nhân nắm tay nhau trên con đường nhỏ giữa vườn cây miền quê Nam Bộ, mái tóc người con gái bay nhẹ trong gió, ánh nắng ban mai xuyên qua tán lá, gợi nét dịu dàng và hoài niệm.",
+      licenseNote: "Ảnh do chủ dự án tự upload R2 với key images/poems/vi-sao-thuong.png.",
+    },
+  },
   ];
 
 export const featuredPoem = poems.find((item) => item.status === "published") ?? poems[0];
