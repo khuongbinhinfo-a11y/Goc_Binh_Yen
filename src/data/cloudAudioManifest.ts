@@ -2,6 +2,7 @@ export const CLOUD_AUDIO_BASE_URL = "https://pub-a9e671dd309348caa85e940ff8ac822
 
 export const CLOUD_AUDIO_SLUGS = {
   poem: [
+  "vi-sao-thuong",
   "nhu-la-em",
   "nho-lam-ngay-xua-02",
   "giu-cho-minh-chut-du-huong",
@@ -131,6 +132,7 @@ const spiritualM4aSlugs = new Set<string>([
 ]);
 
 const poemM4aSlugs = new Set<string>([
+  "vi-sao-thuong",
   "nhu-la-em",
   "nho-lam-ngay-xua-02",
   "giu-cho-minh-chut-du-huong",
