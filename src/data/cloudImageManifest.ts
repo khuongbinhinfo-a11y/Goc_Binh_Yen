@@ -86,6 +86,7 @@ export const CLOUD_IMAGE_PATHS = [
   "/images/poems/nho-lam-ngay-xua-02.png",
   "/images/poems/nhu-la-em.png",
   "/images/poems/vi-sao-thuong.png",
+  "/images/poems/sau-dong-la-mot-mua-xuan.png",
   "/images/poems/anh-mai-ben-em.png",
   "/images/poems/khong-nguoi.png",
   "/images/poems/cua-thien.png",

@@ -3494,6 +3494,32 @@ Lê Dũng`,
       licenseNote: "Ảnh do chủ dự án tự upload R2 với key images/poems/vi-sao-thuong.png.",
     },
   },
+  {
+    slug: "sau-dong-la-mot-mua-xuan",
+    title: "SAU ĐÔNG LÀ MỘT MÙA XUÂN",
+    tag: "Thơ tình",
+    summary: "Bài thơ là lời gửi dịu dàng sau những mùa lạnh của lòng người: chấp nhận, gìn giữ kỷ niệm, mong người thương hạnh phúc và tin rằng sau đông rồi xuân sẽ trở về.",
+    author: "Lê Dũng",
+    locationDate: "Cái Lậy, 1/1/2024",
+    cardImage: "/images/poems/sau-dong-la-mot-mua-xuan.png",
+    heroImage: "/images/poems/sau-dong-la-mot-mua-xuan.png",
+    audioUrl: "/audio/doc-tho/sau-dong-la-mot-mua-xuan.m4a",
+    hasAudio: true,
+    content: "Lúa đúng thì lúa sẽ trổ bông .\nCây đúng mùa ra hoa kết trái.\nNước lớn đầy sông ... nước sẽ ròng .\nTrách hờn chi , đò phải sang sông .\nĐông nhuốm lạnh , nỗi buồn cuộn lại.\nCho xuân nồng bày nụ hoa xuân.\nEm m hạnh phúc những gì em có .\nAnh an lòng hạnh phúc của em .\nKỷ niệm xưa kết thành chuổi ngọc .\nEm điểm tô cuộc sống trang đài .\nKỹ niệm xưa anh giữ trên tay .\nDệt câu chữ , nàng thơ Diễm lệ .\nEm, nàng thơ của riêng anh đó .\nTa bên nhau không lạc nữa rồi .\nAnh mong dệt thơ thành áo ấm .\nĐông về em giữ ấm tim mình.\nViên mãn với những gì có được .\nChút duyên lành hẹn kiếp lại sinh .\nLữa tình không tắt giữa đêm đông .\nXin giữ lại chờ xuân hoa nở .\nSau đông xuân sẽ về trước ngõ.\nCười thật tươi cho trọn ngày vui .\nAnh xin em được giữ cho mình .\nNgọn lửa tình , ánh mắt đam mê .\nTrong câu thố chín đợi , mười chó .\nNgọn lửa tình , chẳng phút tàn phai .\n\nCái Lậy .\n1/1/2024\nLê Dũng",
+    status: "published",
+    analysis: {
+      emotionFlow: "Bài thơ mở ra bằng quy luật tự nhiên của mùa màng và dòng nước, chuyển sang sự chấp nhận chia xa, nỗi buồn mùa đông, rồi lắng lại trong niềm mong người thương hạnh phúc và hy vọng mùa xuân sẽ trở về.",
+      standoutImages: "Lúa trổ bông, cây kết trái, nước lớn rồi nước ròng, chuỗi ngọc kỷ niệm, áo ấm, ngọn lửa tình và mùa xuân trước ngõ.",
+      meaning: "Sau những lạnh giá và xa cách, con người vẫn có thể giữ lại tình thương, sự an lòng và hy vọng về một mùa xuân mới trong tâm hồn.",
+      memorableLine: "Sau đông xuân sẽ về trước ngõ.\nCười thật tươi cho trọn ngày vui .",
+    },
+    imageResearch: {
+      moodKeywords: ["mùa đông", "mùa xuân", "hy vọng", "ngọn lửa tình", "hoa nở", "miền quê Nam Bộ"],
+      referenceLinks: [],
+      recommendedScene: "Con đường quê yên bình lúc chuyển mùa, ánh nắng xuân dịu nhẹ trước ngõ, những nụ hoa vừa hé nở, gợi cảm giác ấm áp sau ngày đông lạnh.",
+      licenseNote: "Ảnh do chủ dự án cung cấp và tự upload R2 với key images/poems/sau-dong-la-mot-mua-xuan.png.",
+    },
+  },
   ];
 
 export const featuredPoem = poems.find((item) => item.status === "published") ?? poems[0];
